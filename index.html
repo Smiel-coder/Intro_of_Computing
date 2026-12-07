@@ -7,17 +7,25 @@
 <title>Flower Shop | Blooming Flowers</title>
 
 <style>
-* {
+* {                     
+    margin: 0;  
+    html, body {
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    min-height: 100%;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #f7a3eb, #f58ed6);
     min-height: 100vh;
-    color: #222;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
 }
 
 header {
